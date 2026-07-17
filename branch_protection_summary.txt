@@ -1,0 +1,87 @@
+================================================================================
+🔐 REPOSITORY SECURITY AUDIT - loan-eligibility-engine
+================================================================================
+
+⚠️  CURRENT STATUS: BRANCH PROTECTION NOT ENABLED
+================================================================================
+
+Repository Access:
+  ADMIN (Can merge & change settings):
+    • raghavendra-np       (admin role)
+    • pradeep-gda          (admin role)
+  
+  WRITE (Can push & create PRs, but cannot merge):
+    • tarundr-bot          (write role)
+    • santhosht5           (write role)
+
+Branch Protection on 'main':
+  Status: ❌ NOT PROTECTED
+  
+  Issues:
+    ❌ No required code reviews
+    ❌ No approval requirements
+    ❌ Anyone with write access can merge directly
+    ❌ No status checks required
+    ❌ No dismiss stale reviews requirement
+
+================================================================================
+📋 RECOMMENDATION: ENABLE BRANCH PROTECTION
+================================================================================
+
+To ensure only organization owners can merge:
+
+1. Go to: https://github.com/Gradient-Ascent-IN/loan-eligibility-engine/settings/branches
+
+2. Click "Add rule" under "Branch protection rules"
+
+3. Configure:
+   Branch pattern name: main
+   
+   ✅ Require a pull request before merging
+      └─ Require 1 approval
+      
+   ✅ Require status checks to pass before merging
+   
+   ✅ Require branches to be up to date before merging
+   
+   ✅ Dismiss stale pull request approvals
+   
+   ✅ Require code owner reviews
+   
+   ✅ Restrict who can push to matching branches
+      └─ Allow only administrators to push to matching branches
+
+4. Click "Create"
+
+================================================================================
+✅ RESULT AFTER SETUP
+================================================================================
+
+Only these users will be able to merge to 'main':
+  • raghavendra-np  (admin)
+  • pradeep-gda     (admin)
+
+Others will need:
+  • Pull request
+  • Code review approval
+  • Passing status checks
+  • Up-to-date with main
+
+================================================================================
+Alternative: Using GitHub CLI
+================================================================================
+
+Once branch protection is enabled via GitHub UI, verify with:
+
+  gh api repos/Gradient-Ascent-IN/loan-eligibility-engine/branches/main/protection
+
+To automate (requires admin):
+  gh api repos/Gradient-Ascent-IN/loan-eligibility-engine/branches/main/protection \
+    -X PUT \
+    -f required_status_checks='{"strict":true}' \
+    -f required_pull_request_reviews='{"required_approving_review_count":1}' \
+    -f restrict_who_can_push='{"teams":[],"users":[]}' \
+    -f enforce_admins=true
+
+================================================================================
+Generated: July 17, 2026

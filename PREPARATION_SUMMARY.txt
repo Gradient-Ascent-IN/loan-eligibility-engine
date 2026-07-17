@@ -3,7 +3,7 @@
 ================================================================================
 
 📁 PROJECT LOCATION:
-   /Users/apple/Projects/GradientAscent/Prozperity/loan-eligibility-engine
+   GitHub: https://github.com/Gradient-Ascent-IN/loan-eligibility-engine
 
 🎯 PREPARATION STATUS: READY FOR GIT ✅
 

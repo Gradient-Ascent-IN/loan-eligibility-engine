@@ -1,7 +1,7 @@
 # 🏦 Loan Eligibility Engine - Project Summary
 
 **Project Name**: `loan-eligibility-engine`  
-**Owner**: Pradeep Sharma (pradeep@gradientascent.in)  
+**Owner**: Pradeep Achar (pradeep@gradientascent.in)  
 **Status**: ✅ Production Ready  
 **Last Updated**: July 16, 2026
 
@@ -402,4 +402,4 @@ The **Loan Eligibility Engine** is now:
 ---
 
 **Built by**: Claude Code | **Date**: July 16, 2026  
-**Repository**: `/Users/apple/Projects/GradientAscent/Prozperity/loan-eligibility-engine`
+**Repository**: `https://github.com/Gradient-Ascent-IN/loan-eligibility-engine`

@@ -2,7 +2,7 @@
 
 A production-ready **AI-powered loan eligibility calculator** that determines home loan eligibility, calculates EMI, and matches properties based on applicant budget.
 
-**Built for**: Prozperity | **Status**: Production Ready ✅
+**Status**: Production Ready ✅
 
 ---
 
@@ -290,6 +290,6 @@ For issues or questions, check:
 
 ---
 
-**Built with ❤️ by Pradeep Sharma | Prozperity**
+**Built with ❤️ by Pradeep Achar**
 
 Last Updated: July 16, 2026
