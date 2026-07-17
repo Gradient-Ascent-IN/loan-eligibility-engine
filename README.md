@@ -290,6 +290,4 @@ For issues or questions, check:
 
 ---
 
-**Built with ❤️ by Pradeep Sharma | Prozperity**
-
 Last Updated: July 16, 2026
